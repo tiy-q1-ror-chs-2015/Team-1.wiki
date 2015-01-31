@@ -5,3 +5,5 @@
 1/31 -
 
 Need - Error message for experience description length
+
+css/styling for inside pages needs update - splash page is okay
