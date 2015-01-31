@@ -4,8 +4,20 @@
 
 1/31 -
 
-Need - Error message for description length
-              - experience 
-              - reference
+Need 
+ Error message for description length
+             
+ - experience 
+
+ - reference
+
+CSS - JacqAttaq will handle
+
+Research uploading docs for references and essays
+
+School search feature - find and import data
+
+
+
 
 css/styling for inside pages needs update - splash page is okay
