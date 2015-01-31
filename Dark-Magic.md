@@ -1,3 +1,7 @@
 # Wiki Wild
 
-Weren't we talking about a better way to track and plan our dev?
+1/30 Weren't we talking about a better way to track and plan our dev?
+
+1/31 -
+
+Need - Error message for experience description length
