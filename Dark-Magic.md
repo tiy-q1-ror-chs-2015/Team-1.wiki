@@ -11,13 +11,8 @@ Need
 
  - reference
 
-CSS - JacqAttaq will handle
+CSS - JacqAttaq will handle,  inside pages needs update - splash page is okay
 
 Research uploading docs for references and essays
 
 School search feature - find and import data
-
-
-
-
-css/styling for inside pages needs update - splash page is okay
